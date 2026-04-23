@@ -1,0 +1,9 @@
+# Git ignore patterns
+*.skill
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+/tmp/
+memory/heartbeat-state.json

@@ -1,0 +1,16 @@
+{
+  "ts": 1776913289,
+  "source": "web_search + binance ticker 2026-04-23 03:01 UTC",
+  "notes": "BTC ~$77,925; ETH ~$2,351. Both SHORTs active and in profit. BTC bearish structure: below all major MAs, bear flag, exchange inflow spike (11,000 BTC/hr). ETH -0.77% 24h trending lower. SOL -1.66%, AVAX -2.92%, LINK -3.36%. Altcoins broadly weak. Downtrend intact. BTC TP target $77,519.",
+  "scores": {
+    "BTCUSDT": 6,
+    "ETHUSDT": 5,
+    "SOLUSDT": 3,
+    "BNBUSDT": 3,
+    "SUIUSDT": 2,
+    "AVAXUSDT": 1,
+    "LINKUSDT": 1,
+    "INJUSDT": -3
+  },
+  "blocklist": ["INJUSDT"]
+}
