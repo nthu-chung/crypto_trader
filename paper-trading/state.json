@@ -2,45 +2,14 @@
   "session_start": "2026-04-23T02:12:00Z",
   "session_end": "2026-04-23T04:12:00Z",
   "initial_nav": 10000,
-  "current_nav": 10004.6804,
-  "peak_nav": 10004.6804,
+  "current_nav": 10015.936,
+  "peak_nav": 10015.936,
   "drawdown": 0.0,
-  "status": "running",
-  "cycle": 85,
-  "total_trades": 1,
-  "closed_trades_pnl": 4.6804,
-  "open_positions": [
-    {
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry_price": 2355.99,
-      "current_price": 2351.94,
-      "size_usd": 833.3333,
-      "tp": 2337.887143,
-      "sl": 2368.058571,
-      "atr": 12.068571,
-      "sentiment_score": 4,
-      "technical_score": 5,
-      "combined_score": 9,
-      "opened_at": "2026-04-23T02:26:15.759883+00:00",
-      "reason_open": "SHORT:[EMA20<EMA50,Below_VWAP,RSI_bear(34),MACD-,VolSpike(2.3x)]"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "side": "SHORT",
-      "entry_price": 77965.92,
-      "current_price": 77995.07,
-      "size_usd": 833.7234,
-      "tp": 77519.750357,
-      "sl": 78263.366429,
-      "atr": 297.446429,
-      "sentiment_score": 5,
-      "technical_score": 4,
-      "combined_score": 9,
-      "opened_at": "2026-04-23T02:54:47.819802+00:00",
-      "reason_open": "SHORT:[EMA20<EMA50,Below_VWAP,RSI_bear(30),MACD-]"
-    }
-  ],
+  "status": "completed",
+  "cycle": 214,
+  "total_trades": 3,
+  "closed_trades_pnl": 15.936,
+  "open_positions": [],
   "closed_trades": [
     {
       "ts": "2026-04-23T02:42:41.807051+00:00",
@@ -52,6 +21,28 @@
       "pnl": 4.6804,
       "pnl_pct": 0.5616,
       "reason_close": "TP hit @ 77768.7500"
+    },
+    {
+      "ts": "2026-04-23T03:20:15.030480+00:00",
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 2355.99,
+      "exit": 2337.71,
+      "size_usd": 833.3333,
+      "pnl": 6.4658,
+      "pnl_pct": 0.7759,
+      "reason_close": "TP hit @ 2337.7100"
+    },
+    {
+      "ts": "2026-04-23T03:40:54.796484+00:00",
+      "symbol": "BTCUSDT",
+      "side": "SHORT",
+      "entry": 77965.92,
+      "exit": 77518.0,
+      "size_usd": 833.7234,
+      "pnl": 4.7898,
+      "pnl_pct": 0.5745,
+      "reason_close": "TP hit @ 77518.0000"
     }
   ],
   "blocklist": [
